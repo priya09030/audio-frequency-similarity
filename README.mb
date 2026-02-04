@@ -25,15 +25,16 @@ to determine how similar they are.
 ## 📊 Output
 
 ### 1️⃣ Time Domain Comparison
-![Time Domain Output](time.png)
+![Time Domain Output](time.png.png)
 
 ### 2️⃣ Frequency Domain Comparison
-![Frequency Domain Output](frequency.png)
+![Frequency Domain Output](frequency.png.png)
 
 ### 3️⃣ Similarity Score (Terminal Output)
-![Terminal Output](output.png)
+![Terminal Output](output.png.png)
 
 ## How to Run
 ```bash
 pip install librosa numpy matplotlib scipy
+
 python audio_compare.py
