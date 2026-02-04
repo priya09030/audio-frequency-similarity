@@ -36,5 +36,4 @@ to determine how similar they are.
 ## How to Run
 ```bash
 pip install librosa numpy matplotlib scipy
-
 python audio_compare.py
